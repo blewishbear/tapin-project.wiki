@@ -9,12 +9,13 @@ Visitors can...
  **Create:** 
 - If a beer can't be found, a user can create a beer(beer name, brewery name, abv, ibu, style, description) 
 **Read:** 
-- User can view beers they've checked in. 
-- Users can also view a review feed.
+User can 
+- view beers they've checked in. 
+- also view a review feed.
 **Update:** 
-- User can view their profile and update their checkins
+- view their profile and update their checkins
 **Delete:** 
-- User can delete their check-ins
+- delete their check-ins
 
 **2.Checkins**
 - Visitors can view checked in beers by other users
@@ -43,7 +44,7 @@ Visitors can...
 
 **Checkin**
 - id
-- reviews
+- description
 - rating
 - location
 - userId
