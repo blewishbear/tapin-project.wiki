@@ -7,9 +7,13 @@ Visitors can...
 **Read:** Search for beers, and view the beer's profile.
 Logged in users can...
 **Create:** If a beer can't be found, a user can create a beer(beer name, brewery name, abv, ibu, style, description) 
-**Read:** User can view their profile with the beers they've checked in. Users can also view a review feed.
-**Update:** User can view their profile and update their checkins
-**Delete:** User can delete their check-ins
+**Read:** 
+User can view beers they've checked in. 
+Users can also view a review feed.
+**Update:** 
+User can view their profile and update their checkins
+**Delete:** 
+User can delete their check-ins
 
 **2.Checkins**
 Visitors can view checked in beers by other users
