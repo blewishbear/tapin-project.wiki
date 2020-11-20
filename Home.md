@@ -4,16 +4,16 @@ Welcome to the tapin-project wiki!
 
 **1.Drink CRUD**
 -Visitors can...
-**Read:** Search for beers, and view the beer's profile.
+-**Read:** Search for beers, and view the beer's profile.
 -Logged in users can...
-**Create:** 
+-**Create:** 
 -If a beer can't be found, a user can create a beer(beer name, brewery name, abv, ibu, style, description) 
-**Read:** 
+-**Read:** 
 -User can view beers they've checked in. 
 -Users can also view a review feed.
-**Update:** 
+-**Update:** 
 -User can view their profile and update their checkins
-**Delete:** 
+-**Delete:** 
 -User can delete their check-ins
 
 **2.Checkins**
@@ -27,33 +27,33 @@ Welcome to the tapin-project wiki!
 
 **Schema**
 **Users**
-id
-email
-password
+-id
+-email
+-password
 
 **beer**
-id
-beer name, 
-brewery name, 
-abv, 
-ibu, 
-style, 
-description
-userId
+-id
+-beer name, 
+-brewery name, 
+-abv, 
+-ibu, 
+-style, 
+-description
+-userId
 
 **Checkin**
-id
-reviews
-rating
-location
-userId
-beerId
+-id
+-reviews
+-rating
+-location
+-userId
+-beerId
 
 **ReviewFeed**
-id
-userID
-checkinId
-beerId
+-id
+-userID
+-checkinId
+-beerId
 
 
 
