@@ -6,17 +6,17 @@ Welcome to the tapin-project wiki!
 Visitors can...
 - **Read:** Search for beers, and view the beer's profile.
 - Logged in users can...
-- **Create:** 
+ **Create:** 
 - If a beer can't be found, a user can create a beer(beer name, brewery name, abv, ibu, style, description) 
-- **Read:** 
+**Read:** 
 - User can view beers they've checked in. 
 - Users can also view a review feed.
-- **Update:** 
+**Update:** 
 - User can view their profile and update their checkins
-- **Delete:** 
+**Delete:** 
 - User can delete their check-ins
 
- **2.Checkins**
+**2.Checkins**
 - Visitors can view checked in beers by other users
 - Logged in Users can CRUD checkins
 
@@ -32,8 +32,8 @@ Visitors can...
 - password
 
 **beer**
- id
--beer name, 
+- id
+- beer name, 
 - brewery name, 
 - abv, 
 - ibu, 
