@@ -41,26 +41,27 @@ User can
 
 **beer**
 - id
-- beer name, 
-- brewery name, 
-- abv, 
-- ibu, 
-- style, 
+- name, 
+- breweryId,  
 - description
+- style
 - userId
+
+**brewery**
+- id
+- name
+- location
 
 **Checkin**
 - id
 - description
-- rating
-- location
 - userId
 - beerId
 
 **Toast**
 - id
 - userId
-- beerId
+- checkinId
 
 
 
