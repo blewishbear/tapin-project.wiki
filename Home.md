@@ -21,7 +21,14 @@ User can
 - Visitors can view checked in beers by other users
 - Logged in Users can CRUD checkins
 
-**3.Review Feed**
+**Navigate**
+- login page
+- home page(shows checkins)
+- brewery page
+- beers
+
+
+**4.Review Feed**
 - Visitors can view review feed
 - Logged in Users can view review feed and toast(like) other checked in beers from other users
 
@@ -50,10 +57,9 @@ User can
 - userId
 - beerId
 
-**ReviewFeed**
+**Toast**
 - id
-- userID
-- checkinId
+- userId
 - beerId
 
 
