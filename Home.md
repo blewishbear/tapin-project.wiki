@@ -28,7 +28,7 @@ User can
 - beers
 
 
-**4.Review Feed**
+**3.Review Feed**
 - Visitors can view review feed
 - Logged in Users can view review feed and toast(like) other checked in beers from other users
 
