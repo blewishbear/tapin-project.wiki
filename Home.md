@@ -1,6 +1,6 @@
 Welcome to the tapin-project wiki!
 
-**Feature List **
+**Feature List**
 
 **1.Drink CRUD**
 Visitors can...
